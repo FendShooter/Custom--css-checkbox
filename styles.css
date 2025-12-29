@@ -33,3 +33,28 @@ a:link,
 :visited {
   color: #333;
 }
+.checkbox-wrapper {
+  width: 100%;
+  height: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkmark {
+  width: 50px;
+  border-radius: 10px;
+  aspect-ratio: 1;
+  background-color: rgb(106, 149, 196);
+  cursor: pointer;
+  transform: all 500ms;
+
+  background-size: 0%;
+  transition: all 500ms;
+}
+
+input[type='checkbox']:checked ~ .checkmark {
+  background: url(checkmark.png) center no-repeat, green;
+  background-size: 50%;
+  border: 1px solid #e9e9e9;
+}
